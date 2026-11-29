@@ -109,6 +109,7 @@ if(GLSLC_FOUND)
 	# Compile cube shaders by default for Variant 1 (cube)
 	compile_shader(cube.vert)
 	compile_shader(cube.frag)
+	compile_shader(shadow.vert)
 
 	add_custom_target(shaders DEPENDS ${_SHADER_BINARIES})
 	add_dependencies(${PROJECT_NAME} shaders)

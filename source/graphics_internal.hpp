@@ -13,6 +13,7 @@ namespace graphics::internal {
 struct Context {
 	VkPhysicalDevice physical_device;
 	VkDevice device;
+	GLFWwindow* window = nullptr;
 
 	VmaAllocator allocator;
 
